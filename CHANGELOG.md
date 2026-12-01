@@ -10,6 +10,10 @@ it, so a shape added here must match the spec exactly.
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite (`*_test.go`) and the CI test step.
+
 ### Changed
 
 - Doc comments on `Project.PostgresChannel`, `CreateProjectRequest.PostgresVersion` and
