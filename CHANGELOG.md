@@ -20,6 +20,7 @@ it, so a shape added here must match the spec exactly.
   `PostgresVersion` follow PostgreSQL 19's GA: 19 is no longer described as a beta, and `stable`
   is the proven GA majors (more than one; `Default` marks the one new databases get) rather than
   "the default". No API or behaviour change.
+- Go 1.27.5.
 
 ## [1.16.0] - 2026-11-12
 
